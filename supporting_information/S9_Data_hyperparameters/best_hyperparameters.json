@@ -1,0 +1,19 @@
+{
+  "gpu": 0,
+  "trial": 58,
+  "score": 1.1082205698439136,
+  "val": 1.0799788766437106,
+  "params": {
+    "learning_rate": 5e-4,
+    "temperature": 0.10000121663344996,
+    "hidden_dim": 512,
+    "batch_n_ec": 64,
+    "n_pos": 8,
+    "n_neg": 30,
+    "n_hard_ec": 10,
+    "weight_decay": 1e-5,
+    "dropout": 0.013505984923240316,
+    "jitter_std": 0.01,
+    "centroid_refresh_epochs": 50
+  }
+}
