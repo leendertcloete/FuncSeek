@@ -1,0 +1,30 @@
+{
+  "title": "FuncSeek: Multi-PLM contrastive learning for protein functional similarity search",
+  "description": "FuncSeek embeds proteins through three protein language models (ESM2, ProstT5 and ProteinBERT) and projects the concatenated representation into a 256 dimensional space with a contrastive-trained head, so that cosine distance reflects enzyme function. Retrieval is by nearest neighbour or class centroid. This archive holds the package, the trained projection heads, and the supporting information underlying the reported results.",
+  "license": "Apache-2.0",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Cloete, Leendert J.",
+      "affiliation": "Computational Sciences and Informatics (CSI), Roche Diagnostics, Cape Town, South Africa"
+    },
+    {
+      "name": "Patterton, Hugh G.",
+      "affiliation": "Centre for Bioinformatics and Computational Biology, Department of Biochemistry, Stellenbosch University, Stellenbosch, South Africa"
+    }
+  ],
+  "keywords": [
+    "protein language models",
+    "contrastive learning",
+    "enzyme function prediction",
+    "EC number",
+    "similarity search"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.64898/2026.08.07.738656",
+      "relation": "isSupplementTo",
+      "scheme": "doi"
+    }
+  ]
+}

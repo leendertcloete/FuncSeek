@@ -281,11 +281,16 @@ pytest tests/test_evaluate.py --noconftest
 
 ## Data and model availability
 
-- **Code:** this repository (https://github.com/leendertcloete/FuncSeek), archived at Zenodo (doi: 10.5281/zenodo.XXXXXXX).
-- **Trained projection head:** `models/FuncSeek.pt`, tracked via Git LFS in this repository.
+- **Code:** this repository (https://github.com/leendertcloete/FuncSeek), archived at Zenodo (doi: 10.5281/zenodo.22149399).
+- **Trained projection head:** `models/FuncSeek.pt`, and both checkpoints under `supporting_information/S7_Data_models/`.
+- **Training and validation splits, and the 8,031 BRENDA-validated TrEMBL evaluation set:** `supporting_information/`, files S1 to S3.
+- **Per-table source data:** `supporting_information/`, files S4 to S9.
 - **CARE benchmark:** publicly available (Yang et al., 2024).
-- **Training and validation splits, and the 8,031 BRENDA-validated TrEMBL evaluation set:** archived at Zenodo (doi: 10.5281/zenodo.XXXXXXX).
 - **Protein sequences:** UniProt (SwissProt and TrEMBL), https://www.uniprot.org.
+
+The full SwissProt and TrEMBL embedding matrices are not distributed. They are
+deterministic outputs of the accession lists in S1 to S3 passed through the
+models in S7, and can be regenerated with `funcseek build-reference`.
 
 ---
 

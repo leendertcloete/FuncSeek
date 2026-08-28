@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+title: "FuncSeek: Multi-PLM contrastive learning for protein functional similarity search"
+message: "If you use this software, please cite both the software and the paper."
+type: software
+authors:
+  - family-names: Cloete
+    given-names: Leendert J.
+    email: leendertcloete@gmail.com
+    affiliation: "Computational Sciences and Informatics (CSI), Roche Diagnostics, Cape Town, South Africa"
+  - family-names: Patterton
+    given-names: Hugh G.
+    affiliation: "Centre for Bioinformatics and Computational Biology, Department of Biochemistry, Stellenbosch University, Stellenbosch, South Africa"
+repository-code: "https://github.com/leendertcloete/FuncSeek"
+license: Apache-2.0
+version: 1.0.0
+date-released: "2026-08-28"
+keywords:
+  - protein language models
+  - contrastive learning
+  - enzyme function prediction
+  - EC number
+  - similarity search
+abstract: >-
+  FuncSeek embeds proteins through three protein language models (ESM2, ProstT5
+  and ProteinBERT) and projects the concatenated representation into a 256
+  dimensional space with a contrastive-trained head, so that cosine distance
+  reflects enzyme function. Retrieval is by nearest neighbour or class centroid.
+preferred-citation:
+  type: article
+  title: "Multi-PLM contrastive learning for protein functional similarity search"
+  authors:
+    - family-names: Cloete
+      given-names: Leendert J.
+    - family-names: Patterton
+      given-names: Hugh G.
+  year: 2026
+  doi: 10.64898/2026.08.07.738656
+  journal: bioRxiv
